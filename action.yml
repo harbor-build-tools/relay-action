@@ -1,0 +1,7 @@
+name: Relay notes
+description: Posts relay notes for a build
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "Relay notes posted by relay-action 1.0"
