@@ -4,4 +4,4 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: echo "Relay notes posted by relay-action 1.0"
+      run: echo "Relay notes posted by relay-action 1.1 r8kq2m in $GITHUB_REPOSITORY"
